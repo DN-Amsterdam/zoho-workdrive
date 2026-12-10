@@ -10,7 +10,7 @@
         "league/flysystem": "^^3.0",
         "illuminate/cache": "^13.0",
         "illuminate/http": "^13.0",
-        "joytekmotion/zoho-oauth": "^1.0",
+        "digitalnatives/zoho-oauth": "dev-main",
         "league/mime-type-detection": "^1.15"
     },
     "require-dev": {
@@ -38,5 +38,11 @@
             "Joytekmotion\\Zoho\\Workdrive\\Tests\\": "tests"
         }
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/DN-Amsterdam/zoho-oauth.git"
+        }
+    ],
     "minimum-stability": "stable"
 }
