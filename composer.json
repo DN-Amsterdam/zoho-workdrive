@@ -7,7 +7,7 @@
     "require": {
         "php": "^8.1",
         "guzzlehttp/guzzle": "^7.5",
-        "league/flysystem": "^^3.0",
+        "league/flysystem": "^3.0",
         "illuminate/cache": "^13.0",
         "illuminate/http": "^13.0",
         "digitalnatives/zoho-oauth": "dev-main",
